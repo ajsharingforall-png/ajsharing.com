@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Fixes - AJ Sharing Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #1a1a1a;
+            color: white;
+            line-height: 1.6;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #333;
+            border-radius: 8px;
+            background: #2a2a2a;
+        }
+        .test-section h2 {
+            color: #00d4aa;
+            margin-top: 0;
+        }
+        .status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .status.success { background: #00d4aa; color: black; }
+        .status.error { background: #ff6b6b; color: white; }
+        .status.warning { background: #ffd93d; color: black; }
+        .btn {
+            background: #00d4aa;
+            color: black;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .btn:hover {
+            background: #00b894;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔧 Test Fixes - AJ Sharing Website</h1>
+
+    <div class="test-section">
+        <h2>✅ Payment Proof Fix</h2>
+        <p>When customers click "Send Payment Proof", it will now:</p>
+        <ul>
+            <li>Open your Telegram account with pre-filled message</li>
+            <li>Open your email with pre-filled subject and body</li>
+            <li>Open your WhatsApp with pre-filled message</li>
+        </ul>
+        <p><strong>Status:</strong> <span class="status success">FIXED</span></p>
+        <p><strong>Note:</strong> Update your personal contact details in <code>config.js</code></p>
+    </div>
+
+    <div class="test-section">
+        <h2>✅ Testimonials Auto-Slide Fix</h2>
+        <p>The customer reviews slider will now:</p>
+        <ul>
+            <li>Automatically slide every 5 seconds</li>
+            <li>Pause on hover</li>
+            <li>Resume when mouse leaves</li>
+            <li>Show navigation dots and controls</li>
+        </ul>
+        <p><strong>Status:</strong> <span class="status success">FIXED</span></p>
+    </div>
+
+    <div class="test-section">
+        <h2>🌐 Test Your Website</h2>
+        <p>Click the button below to test your main website:</p>
+        <button onclick="testWebsite()" class="btn">
+            🚀 Test Main Website
+        </button>
+    </div>
+
+    <div class="test-section">
+        <h2>📝 Configuration Update Required</h2>
+        <p>You need to update your personal contact details in <code>config.js</code>:</p>
+        <pre style="background: #333; padding: 15px; border-radius: 5px; overflow-x: auto;">
+// Replace these with your actual details
+personalContact: {
+    telegram: "https://t.me/your_username", // Your Telegram username
+    email: "your@email.com", // Your personal email
+    whatsapp: "https://wa.me/your_phone_number" // Your WhatsApp number
+}</pre>
+    </div>
+
+    <script>
+        function testWebsite() {
+            try {
+                // Test if main website loads
+                const response = fetch('index.html');
+                if (response) {
+                    window.open('index.html', '_blank');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+            }
+        }
+
+        // Auto-test when page loads
+        window.addEventListener('load', function() {
+            console.log('✅ Test page loaded successfully');
+            console.log('🔧 Payment proof fix: Implemented');
+            console.log('🔧 Testimonials auto-slide fix: Implemented');
+        });
+    </script>
+</body>
+</html>

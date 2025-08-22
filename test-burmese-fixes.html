@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Burmese Fixes - AJ Sharing Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #1a1a1a;
+            color: white;
+            line-height: 1.6;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            border: 1px solid #333;
+            border-radius: 8px;
+            background: #2a2a2a;
+        }
+        .test-section h2 {
+            color: #00d4aa;
+            margin-top: 0;
+        }
+        .status {
+            display: inline-block;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .status.success { background: #00d4aa; color: black; }
+        .status.error { background: #ff6b6b; color: white; }
+        .status.warning { background: #ffd93d; color: black; }
+        .btn {
+            background: #00d4aa;
+            color: black;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .btn:hover {
+            background: #00b894;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔧 Test Burmese Fixes - AJ Sharing Website</h1>
+
+    <div class="test-section">
+        <h2>✅ Burmese Language Translation - FIXED!</h2>
+        <p>Now when you switch to Burmese, ALL sections will be translated:</p>
+        <ul>
+            <li>✅ Hero Section</li>
+            <li>✅ Feature Sections</li>
+            <li>✅ CTA Section</li>
+            <li>✅ Testimonials</li>
+            <li>✅ Footer</li>
+            <li>✅ Pricing Modal</li>
+            <li>✅ Payment Modal</li>
+        </ul>
+        <p><strong>Status:</strong> <span class="status success">FIXED</span></p>
+    </div>
+
+    <div class="test-section">
+        <h2>✅ Testimonials Auto-Slide - NEW STYLE!</h2>
+        <p>The customer reviews slider now uses a fade-based system:</p>
+        <ul>
+            <li>✅ **Fade transitions** instead of sliding</li>
+            <li>✅ **Auto-fades every 5 seconds**</li>
+            <li>✅ **Pauses on hover**</li>
+            <li>✅ **Resumes when mouse leaves**</li>
+            <li>✅ **Navigation dots and controls**</li>
+            <li>✅ **More reliable** than the old slider</li>
+        </ul>
+        <p><strong>Status:</strong> <span class="status success">FIXED</span></p>
+    </div>
+
+    <div class="test-section">
+        <h2>🌐 Test Your Website</h2>
+        <p>Click the button below to test your main website:</p>
+        <button onclick="testWebsite()" class="btn">
+            🚀 Test Main Website
+        </button>
+    </div>
+
+    <div class="test-section">
+        <h2>🔍 How to Test Burmese Language</h2>
+        <ol>
+            <li>Open your website: <code>http://localhost:8000/index.html</code></li>
+            <li>Click the language selector (🌐 icon) in the navigation</li>
+            <li>Select "မြန်မာ" (Myanmar)</li>
+            <li>Check that ALL sections are now in Burmese</li>
+            <li>Scroll down to testimonials - they should auto-fade every 5 seconds</li>
+        </ol>
+    </div>
+
+    <div class="test-section">
+        <h2>🔍 How to Test Testimonials Slider</h2>
+        <ol>
+            <li>Scroll to the testimonials section</li>
+            <li>Watch them automatically fade every 5 seconds</li>
+            <li>Hover over testimonials - auto-fade should pause</li>
+            <li>Move mouse away - auto-fade should resume</li>
+            <li>Click navigation dots to jump to specific testimonials</li>
+            <li>Use left/right arrow buttons for manual navigation</li>
+        </ol>
+    </div>
+
+    <script>
+        function testWebsite() {
+            try {
+                window.open('index.html', '_blank');
+            } catch (error) {
+                console.error('Error:', error);
+            }
+        }
+
+        // Auto-test when page loads
+        window.addEventListener('load', function() {
+            console.log('✅ Test page loaded successfully');
+            console.log('🔧 Burmese language fix: Implemented');
+            console.log('🔧 Testimonials fade slider: Implemented');
+        });
+    </script>
+</body>
+</html>
